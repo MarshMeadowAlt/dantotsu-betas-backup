@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/dantotsu-betas](https://github.com/MarshMeadow/dantotsu-betas)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 <p align="center">
 </p>
 <p align="center">
