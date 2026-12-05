@@ -1,8 +1,5 @@
-> **Backup/clone of [MarshMeadow/dantotsu-betas](https://github.com/MarshMeadow/dantotsu-betas) — fork of [albertxiao/Dantotsu](https://github.com/albertxiao/Dantotsu)** — mirrored copy for archival; development happens on the upstream repo.
-
----
-
 > **Backup/clone of [MarshMeadow/dantotsu-betas](https://github.com/MarshMeadow/dantotsu-betas)** — mirrored copy for archival; development happens on the original repo.
+> **Fork of [albertxiao/Dantotsu](https://github.com/albertxiao/Dantotsu)** — this backup mirrors a fork; development happens on the upstream repo.
 
 ---
 
